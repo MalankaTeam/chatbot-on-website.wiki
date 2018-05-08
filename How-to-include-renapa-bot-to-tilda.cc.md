@@ -5,3 +5,9 @@
 
 * Переходим в настройки
 ![Заходим в настройки страницы](http://i.prntscr.com/EKAr_lD5Qjqj3Yz_jDCuiw.png)
+* Переходим на вкладку "дополнительно" и находим там секцию "HTML код для вставки внутрь HEAD", жмем на "Редактировать код"
+![Редактировать код](http://i.prntscr.com/e8CnlhtJS3Wn3FeDGPVRug.png)
+* Далее копируем код со [страницы](https://github.com/MalankaTeam/chatbot-on-website/blob/master/ms-chatbot-for-ranepa-website.html) начиная с секции:
+`<!-- THIS IS START FOR HEADER BLOCK.   ЭТО НАЧАЛО ДЛЯ БЛОКА В ШАПКЕ СТРАНИЦЫ -->` и заканчивая в секции 
+`<!-- THIS IS END FOR HEADER BLOCK.   ЭТО КОНЕЦ ДЛЯ БЛОКА В ШАПКЕ СТРАНИЦЫ -->`
+![сохраняем код](http://i.prntscr.com/Znz5LL-ZQvO3PfyfHIN9ZQ.png)
